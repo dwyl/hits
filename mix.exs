@@ -61,7 +61,7 @@ defmodule Hits.MixProject do
       {:telemetry_metrics, "~> 0.6"},
       {:telemetry_poller, "~> 1.0"},
       {:phoenix_live_reload, "~> 1.7.0", only: :dev},
-      {:gettext, "~> 1.0.0"},
+      {:gettext, "~> 1.1.0"},
       {:jason, "~> 1.4.0"},
       {:plug_cowboy, "~> 2.9.0"},
       {:plug_crypto, "~> 2.2.0"},
